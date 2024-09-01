@@ -3,12 +3,11 @@
   * Nils
   * Tim
   * Elias
-* **Blender:** 
-  * Jannik
-* **Grafik:** 
+* **Grafik/Blender:** 
   * Bastian
   * Bartusz
   * Iwan (Springer)
+  * Jannik
 * **Story, Rätsel:** 
   * Kevin
   * Umut
