@@ -1,5 +1,3 @@
-# Story
-
 ## Anfang
 ### Infos
 * Haus (verlassen; groß)
