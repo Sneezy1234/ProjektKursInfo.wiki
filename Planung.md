@@ -1,5 +1,3 @@
-# Planung
-
 **Game Engine:** [Unity](https://unity.com/de) [(Download)](https://unity.com/de/download)
 
 **Aufteilung:** 
