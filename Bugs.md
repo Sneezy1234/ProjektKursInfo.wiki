@@ -1,4 +1,4 @@
 # Bugs in current game
 
-"* <Bug name> : <Bug description>"
+"* 'Bug name : Bug description"
 
