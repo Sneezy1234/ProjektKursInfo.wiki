@@ -12,7 +12,7 @@
 * [ ] Anleitung
 * [ ] Quellen
 
-**Ideen:**
+## Ideen:
 * 3D-Spiel
 * Horror
 * First Person
@@ -33,7 +33,7 @@
 * Etagen
 * Aus dem Haus rausgehen
 
-**Tutorial:** 
+## Tutorial:
 * Autofahren (Umsehen)
 * Panne (Laufen)
 * Hocken
