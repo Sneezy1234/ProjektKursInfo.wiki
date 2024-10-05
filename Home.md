@@ -4,7 +4,7 @@ Im Repository sind die Dateien des Unity Projektes und somit auch unser Projekt.
 
 Geschätzte Fertigstellung des Projekts:
 
-![68,75%](https://progress-bar.xyz/42?width=600&?title=Name+des+Spiels) (Last Updated 5.10.24)
+![68,75%](https://progress-bar.xyz/42?width=600&?title=Schizophrenia) (Last Updated 5.10.24)
 
 ***
 
@@ -15,5 +15,5 @@ Geschätzte Fertigstellung des Projekts:
 
 ***
 
-Wir wünschen **viel Spaß** beim erkunden der Welt von _Name Unklar_ und dem plötzlichen Ereignis was das Leben von Nick ändern würde…
+Wir wünschen **viel Spaß** beim erkunden der Welt von _Schizophrenia_ und dem plötzlichen Ereignis was das Leben von Nick ändern würde…
 oder beenden.
