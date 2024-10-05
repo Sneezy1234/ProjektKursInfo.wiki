@@ -4,9 +4,9 @@ _Projekt-Kurs-Informatik (2024-2025)_
 
 Im Repository sind die Dateien des Unity Projektes und somit auch unser Projekt.
 
-Geschätzte Fertigstellung des Projekts:
+Geschätzte Fertigstellung des Projekts (Angaben ohne Gewähr):
 
-![68,75%](https://progress-bar.xyz/42?width=600&?title=Schizophrenia) (Last Updated 5.10.24)
+![68,75%](https://progress-bar.xyz/21?width=600&?title=Schizophrenia) (Last Updated 5.10.24)
 
 ***
 
