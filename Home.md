@@ -1,4 +1,6 @@
-# Willkommen auf dem Wiki des **Projekt-Kurs-Informatik (2024-2025)**
+# Willkommen auf dem Wiki des ** Schizophrenia**
+
+_Projekt-Kurs-Informatik (2024-2025)_
 
 Im Repository sind die Dateien des Unity Projektes und somit auch unser Projekt.
 
