@@ -5,9 +5,9 @@ Im Repository sind die Dateien des Unity Projektes und somit auch unser Projekt.
 ***
 
 ## Inhalt
+* [Mitwirkenden](Mitwirkenden)
 * [Planung](Planung)
 * [Story](Story)
-* [Mitwirkenden](Mitwirkenden)
 
 ***
 
