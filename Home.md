@@ -1,4 +1,4 @@
-# Willkommen auf dem Wiki des **Projekt-Kurs-Informatik**
+# Willkommen auf dem Wiki des **Projekt-Kurs-Informatik (2024-2025)**
 
 Im Repository sind die Dateien des Unity Projektes und somit auch unser Projekt.
 
