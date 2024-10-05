@@ -11,7 +11,7 @@
 ### Jannik 
 > _als Designer und Programmierer_
 
-### Barstuz 
+### Bartusz 
 > _als Designer_
 
 ### Iwan 
