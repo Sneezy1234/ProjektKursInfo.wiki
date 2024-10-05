@@ -1,3 +1,9 @@
+# !WARNUNG!
+# Diese Seite Enthält Spoiler zur Story und Plot des Spieles
+## Überlegen Sie nochmal ob Sie diese nicht durch das Spiel lieber herausfinden wollen :D
+
+***
+
 ## Anfang
 ### Infos
 * Haus (verlassen; groß)
