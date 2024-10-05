@@ -1,4 +1,4 @@
-# Willkommen auf dem Wiki des ** Schizophrenia**
+# Willkommen auf dem Wiki von Schizophrenia
 
 _Projekt-Kurs-Informatik (2024-2025)_
 
